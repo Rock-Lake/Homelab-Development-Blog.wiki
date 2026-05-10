@@ -72,6 +72,7 @@ A computer that has:
 
 ### Choosing Install location
 > ⚠️ **Proxmox requires the entire hard disk rather than a partition, so if you are attempting to dual boot Proxmox VE or install it on a partitioned hard disk, backup your files from the computer's hard disk.**
+
 8.Choose the Hard disk to be installed then click next.
 
 <img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_09_01" src="https://github.com/user-attachments/assets/fe322b1e-3a5f-42dc-860f-e6123dc34abb" />
@@ -86,4 +87,13 @@ A computer that has:
 <img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_10_05" src="https://github.com/user-attachments/assets/8a27cb36-b4f9-4c81-9448-b4bdc2f1483e" />
 
 ### Configuring Management Interface
-11. 
+11. Choose the interface that you will use to manage the computer with proxmox VE. For me, I chose the Ethernet interface `enp0s3`.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_11_18" src="https://github.com/user-attachments/assets/58aeaaba-ad29-44fe-aaa3-7e771513d295" />
+
+12. Type the Fully Qualified Domain Name (FQDN), i.e, the address that you will use to access the proxmox VE from the internet if it's connected to it.
+
+13. Type the IP address for Proxmox VE web interface, Gateway IP for connecting to the internet, and the DNS server to resolve web addresses to IP address.
+
+> ⚠️ If you are using a router to connect your proxmox VE computer to the network, then reserve the IP address you added into the DHCP reserved list on the router's management interface.
+
