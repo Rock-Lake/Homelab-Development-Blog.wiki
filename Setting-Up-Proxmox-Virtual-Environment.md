@@ -109,4 +109,26 @@ A computer that has:
 
 ## Starting up Proxmox VE
 
-1. Plug the Ethernet cable into the proxmox VE and the other end into the router Ethernet Port.
+1. Plug the Ethernet cable into the proxmox VE computer and the other end into the router Ethernet Port.
+
+2. Turn on the Proxmox computer and wait for it to load the login terminal.
+
+<img width="768" height="576" alt="VirtualBox_Proxmox_09_05_2026_13_19_44" src="https://github.com/user-attachments/assets/a9fba7d9-101e-4dcb-90b7-7e328a7096f3" />
+
+3. On the login screen type the following:
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_21_27" src="https://github.com/user-attachments/assets/f9a578cc-5039-4d3b-8ee2-1b2683305c27" />
+
+> `Proxmox login:` root
+
+> `Password:` your password
+
+4. Now we can access the Web GUI from out client computer. Move to your client computer and connect it to the same network as the proxmox VE computer.
+
+5. Open your browser and type the IP address of the Proxmox VE and port 8006, example: `192.168.1.2:8006` 
+
+4. Let's check the internet connectivity with `ping -c 4 8.8.8.8`
+
+<img width="741" height="242" alt="Screenshot 2026-05-10 193813" src="https://github.com/user-attachments/assets/d7f452a9-05b6-4bc3-9b37-6c2df62f9a28" />
+
+6. We need to update and upgrade the system with `apt update && apt upgrade -y`
