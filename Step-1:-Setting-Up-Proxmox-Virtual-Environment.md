@@ -97,3 +97,16 @@ A computer that has:
 
 > ⚠️ If you are using a router to connect your proxmox VE computer to the network, then reserve the IP address you added into the DHCP reserved list on the router's management interface.
 
+14. Confirm your choices in the summary page. If there is any discrepancies, Go back to the correct step and change your choices.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_12_02" src="https://github.com/user-attachments/assets/4417fbe0-2f63-4ba9-a46e-367d5cb24f6a" />
+
+15. Wait until installation is complete. When done, the computer will reboot automatically, unless you disable `Automatically reboot after successful installation`.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_12_23" src="https://github.com/user-attachments/assets/81fd30c5-f490-41e1-ab30-3553259d45b1" />
+
+16. Unplug the thumb drive before it reboots.
+
+## Starting up Proxmox VE
+
+1. Plug the Ethernet cable into the proxmox VE and the other end into the router Ethernet Port.
