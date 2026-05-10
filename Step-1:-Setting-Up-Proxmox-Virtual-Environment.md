@@ -1,0 +1,72 @@
+# Overview
+In this wiki page, we will walkthrough the installation and configuration of a [Proxmox Virtual Environment](https://www.proxmox.com/en/products/proxmox-virtual-environment/overview) local server.
+
+# Prerequisites
+
+Before we begin, you will require the following items:
+
+## Hardware Requirements
+
+A computer that has:
+
+- Intel 64 or AMD64 Processor with Intel VT/AMD-V CPU flag.
+
+- Minimum 2 GB  RAM for OS and Proxmox VE services. Plus designated memory for guests. 
+
+- Fast and redundant storage, best results with SSD disks.
+
+- Ethernet Port(NIC) 
+
+- Cat5 Ethernet Cable
+
+- A thumb drive with 8GB of storage
+## Software Requirements
+
+- A bootable USB media creation tool such as [Rufus](https://rufus.ie/en/#download), [Balena Etcher](https://etcher.balena.io/#download-etcher), or [Ventoy](https://www.ventoy.net/en/download.html)
+
+- A download of [Proxmox Virtual Environment ISO](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/iso)
+# Setup
+## Preparing the Installation Media
+
+1. Download [Rufus](https://rufus.ie/en/#download) USB media creation tool, and [Proxmox Virtual Environment ISO](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/iso)
+
+2. Install Rufus on your computer.
+
+3. Open Rufus from the Start menu or desktop icon.
+
+<img width="573" height="788" alt="Screenshot 2026-05-10 104814" src="https://github.com/user-attachments/assets/cd7ac12a-54c9-4c2f-afad-8ca9023ecc00" />
+
+4. Plug your thumb drive to your computer and choose the drive from the list of Devices.
+
+5. Click SELECT and choose the Proxmox VE ISO from your directory.
+
+6. Confirm the ISOHybrid image Detected by pressing OK and click START.
+
+7. Wait until the Proxmox installation media is created, then click CLOSE.
+
+## Installing Proxmox VE
+
+1. Safely remove the proxmox ve installation media, and plug the thumb drive into the computer.
+
+2. Turn on the computer and go to BIOS by pressing either `ESC`, `F2`, `F10`, `Del`, or `F12`.
+
+3. Go to the BIOS Boot settings and change the boot order to the Proxmox thumb drive.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_10_05_2026_12_57_00" src="https://github.com/user-attachments/assets/354a3810-8a99-43d6-bad0-0e2ec9931dfe" />
+
+4. Save and Exit by pressing `Esc` and wait for the proxmox VE installer to load.
+
+<img width="768" height="576" alt="VirtualBox_Proxmox_09_05_2026_13_03_17" src="https://github.com/user-attachments/assets/3e9a0920-d4aa-4732-93f5-b2261cb1f4bf" />
+
+5. Use the arrow keys to move to `Install Proxmox VE (Graphical)` and press `Enter`.
+
+6. Wait until the graphical installer loads.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_06_10" src="https://github.com/user-attachments/assets/b3c176ef-f98a-4d6c-86fd-5cc039e6beae" />
+
+7. Read and Agree to the End User License Agreement(EULA)
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_08_42" src="https://github.com/user-attachments/assets/ab537bea-1d5c-49df-b3ff-ed9ab2f9a31e" />
+
+8.Choose the Hard disk to be installed.
+> ⚠️ **Proxmox requires the entire hard disk rather than a partition, so if you are attempting to dual boot Proxmox VE or install it on a partitioned hard disk, backup your files from the computer's hard disk.**
