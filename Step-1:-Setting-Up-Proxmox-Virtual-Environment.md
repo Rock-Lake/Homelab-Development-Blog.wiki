@@ -46,6 +46,7 @@ A computer that has:
 
 ## Installing Proxmox VE
 
+### Configuring Boot Order
 1. Safely remove the proxmox ve installation media, and plug the thumb drive into the computer.
 
 2. Turn on the computer and go to BIOS by pressing either `ESC`, `F2`, `F10`, `Del`, or `F12`.
@@ -58,6 +59,7 @@ A computer that has:
 
 <img width="768" height="576" alt="VirtualBox_Proxmox_09_05_2026_13_03_17" src="https://github.com/user-attachments/assets/3e9a0920-d4aa-4732-93f5-b2261cb1f4bf" />
 
+### Starting Installation
 5. Use the arrow keys to move to `Install Proxmox VE (Graphical)` and press `Enter`.
 
 6. Wait until the graphical installer loads.
@@ -68,5 +70,20 @@ A computer that has:
 
 <img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_08_42" src="https://github.com/user-attachments/assets/ab537bea-1d5c-49df-b3ff-ed9ab2f9a31e" />
 
-8.Choose the Hard disk to be installed.
+### Choosing Install location
 > ⚠️ **Proxmox requires the entire hard disk rather than a partition, so if you are attempting to dual boot Proxmox VE or install it on a partitioned hard disk, backup your files from the computer's hard disk.**
+8.Choose the Hard disk to be installed then click next.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_09_01" src="https://github.com/user-attachments/assets/fe322b1e-3a5f-42dc-860f-e6123dc34abb" />
+
+### Choosing Datetime, password and email
+9. Choose the Country, Time zone and keyboard layout and click `Next`.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_09_26" src="https://github.com/user-attachments/assets/9d386fa6-1175-4f45-b449-b459d68b3e03" />
+
+10. Type the password, confirm the password, and write a valid email for Proxmox VE to send you important notifications.
+
+<img width="960" height="600" alt="VirtualBox_Proxmox_09_05_2026_13_10_05" src="https://github.com/user-attachments/assets/8a27cb36-b4f9-4c81-9448-b4bdc2f1483e" />
+
+### Configuring Management Interface
+11. 
