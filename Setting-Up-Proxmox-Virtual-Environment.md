@@ -125,7 +125,7 @@ A computer that has:
 
 ### Logging into the Web GUI
 
-4. Now we can access the Web GUI from out client computer. Move to your client computer and connect it to the same network as the proxmox VE computer.
+4. Now we can access the Web GUI from your client computer. Move to your client computer and connect it to the same network as the proxmox VE computer.
 
 5. Open your browser and type the IP address of the Proxmox VE and port 8006, example: `192.168.1.2:8006`
 
