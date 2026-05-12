@@ -181,7 +181,13 @@ A computer that has:
 
 18. Click `Refresh` and wait until `apt-get update` is completed, then close the dialog box.
 
-19. Click `Upgrade` to upgrade the system, this will take sometime depending on the speed of your internet connection.
+<img width="997" height="291" alt="Screenshot 2026-05-12 194549" src="https://github.com/user-attachments/assets/0c4adf4e-9352-4992-8d43-e0981fd311ba" />
+
+19. Click `Upgrade` to upgrade the system, then type `y`. This will take sometime depending on the speed of your internet connection.
+
+<img width="979" height="585" alt="Screenshot 2026-05-12 195743" src="https://github.com/user-attachments/assets/f6329cab-c869-456e-b968-24f211bc9c8c" />
+
+<img width="956" height="505" alt="Screenshot 2026-05-12 200020" src="https://github.com/user-attachments/assets/b91f38ef-ecda-4934-9a97-83a6ca897bda" />
 
 # Conclusion
 
