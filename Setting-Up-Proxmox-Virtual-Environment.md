@@ -123,12 +123,68 @@ A computer that has:
 
 > `Password:` your password
 
+### Logging into the Web GUI
+
 4. Now we can access the Web GUI from out client computer. Move to your client computer and connect it to the same network as the proxmox VE computer.
 
-5. Open your browser and type the IP address of the Proxmox VE and port 8006, example: `192.168.1.2:8006` 
+5. Open your browser and type the IP address of the Proxmox VE and port 8006, example: `192.168.1.2:8006`
 
-4. Let's check the internet connectivity with `ping -c 4 8.8.8.8`
+6. Your Browser will warn the connection is not private. Click `Advanced` then click `Proceed to 192.168.1.2(unsafe)`
+
+<img width="845" height="529" alt="Screenshot 2026-05-12 174116" src="https://github.com/user-attachments/assets/34280f0a-ec67-4c4d-90bc-d027eda173b0" />
+
+<img width="913" height="661" alt="Screenshot 2026-05-12 174109" src="https://github.com/user-attachments/assets/021d9277-0500-4797-a406-e3b7b3ddc5a9" />
+
+7. You will be greeted with a login screen, type the same credentials as written on [step 3](#starting-up-proxmox-ve)
+
+<img width="518" height="251" alt="Screenshot 2026-05-12 173247" src="https://github.com/user-attachments/assets/e2fcb3b4-dd3b-42d9-8801-9007f491bd0f" />
+
+8. After logging in, a `No Valid Subscription` warning will pop up, click `OK`.
+
+<img width="764" height="168" alt="Screenshot 2026-05-12 183002" src="https://github.com/user-attachments/assets/75a75dcf-b173-4007-af6b-f9b2f39c276e" />
+
+9. Click the `Proxmox` node, then open a shell.
+
+<img width="425" height="646" alt="Screenshot 2026-05-12 184729" src="https://github.com/user-attachments/assets/3812d3a1-6d1e-4464-bade-78a42f075a45" />
+
+<img width="650" height="101" alt="Screenshot 2026-05-12 184742" src="https://github.com/user-attachments/assets/0433334f-c8ad-4946-8a1c-d2a9fbd9d307" />
+
+### Checking Internet connection and updating System
+
+10. Let's check the internet connectivity with `ping -c 4 8.8.8.8`
 
 <img width="741" height="242" alt="Screenshot 2026-05-10 193813" src="https://github.com/user-attachments/assets/d7f452a9-05b6-4bc3-9b37-6c2df62f9a28" />
 
-6. We need to update and upgrade the system with `apt update && apt upgrade -y`
+11. We need to update and upgrade the system with `apt update && apt upgrade -y`
+
+<img width="1495" height="398" alt="Screenshot 2026-05-12 191548" src="https://github.com/user-attachments/assets/db67aa83-3c2e-4e3a-b03d-ba27d984e8f3" />
+
+### Managing Proxmox subscription
+
+12. As you can see, we need to disable the Enterprise Repositories. Click the `Repositories` menu on the sidebar.
+
+<img width="196" height="590" alt="Screenshot 2026-05-10 220040" src="https://github.com/user-attachments/assets/b89b0999-81d7-42b4-affc-779be2cc99ed" />
+
+13. In the repository list, select any repository that has the `Components` column, `enterprise` or `pve-enterprise` and click the `Disable` button.
+
+14. Now, let's add the `no-subscription` repository by clicking `Add Repository`.
+
+<img width="817" height="517" alt="Screenshot 2026-05-10 220241" src="https://github.com/user-attachments/assets/a57427f2-14e4-4c70-866f-6da1cb740062" />
+
+15. Choose the `No-subscription` option from the dropdown list and Click `Add`.
+
+16. Click the `No-subscription` repository and click `Enable`.
+
+### Updating Proxmox VE
+
+17. Click the `Updates` menu on the sidebar.
+
+18. Click `Refresh` and wait until `apt-get update` is completed, then close the dialog box.
+
+19. Click `Upgrade` to upgrade the system, this will take sometime depending on the speed of your internet connection.
+
+# Conclusion
+
+With this, your Proxmox node is ready to deploy your own services. Additionally, if you want to disable the `No-subscription` message, use the [Proxmox Community Scripts Post Install](https://community-scripts.org/categories?category=proxmox-and-virtualization&preview=post-pve-install) and follow the instructions.
+
+
