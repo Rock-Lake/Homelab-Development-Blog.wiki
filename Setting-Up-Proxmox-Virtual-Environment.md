@@ -185,6 +185,6 @@ A computer that has:
 
 # Conclusion
 
-With this, your Proxmox node is ready to deploy your own services. Additionally, if you want to disable the `No-subscription` message, use the [Proxmox Community Scripts Post Install](https://community-scripts.org/categories?category=proxmox-and-virtualization&preview=post-pve-install) and follow the instructions.
+With this, your Proxmox node is ready to deploy your own services. Additionally, if you want to disable the `No Valid Subscription` message, use the [Proxmox Community Scripts Post Install](https://community-scripts.org/categories?category=proxmox-and-virtualization&preview=post-pve-install) and follow the instructions.
 
 
