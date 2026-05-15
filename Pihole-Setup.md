@@ -11,3 +11,10 @@ Before we can setup Pi-Hole, we require the following:
 - A decently fast internet connection
 
 - A static IP address (Reserved DHCP also works)
+
+- A Linux container template or virtual machine image
+
+# Setup
+
+1. on the Proxmox Web GUI, Click the proxmox node ➡️ `local` linux volume ➡️ CT Images.
+2. 
