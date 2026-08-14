@@ -16,6 +16,8 @@ Before we can setup Pi-Hole, we require the following:
 
 # Setup
 
+## Creating LXC Container
+
 1. On the Proxmox Web GUI, Click the `proxmox` node ▶️  `local` linux volume ▶️  `CT Templates`.
 
 
@@ -55,6 +57,8 @@ Gateway: your router's IP
 
 #DNS: use the host settings
 ```
+## Starting Pi-Hole Container
+
 5. After the container has been created, click the pihole container on the sidebar, then click `>_Console`.
 
 6. On the console login using the following credentials:
@@ -62,6 +66,9 @@ Gateway: your router's IP
 pihole login: root
 password: yourpassword
 ```
+
+## Updating Packages
+
 7. Let's update the system with `apt update && apt upgrade -y`.
 
 8. Let's install some utility packages:
